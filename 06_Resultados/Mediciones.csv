@@ -1,0 +1,6 @@
+registros,tiempo_imperativo_ms,tiempo_funcional_ms,memoria_imperativo_mb,memoria_funcional_mb,equivalencia
+100,0.059,0.1476,0.0001,0.0025,True
+1000,0.5361,1.4118,0.0001,0.0025,True
+10000,5.8275,15.6674,0.0001,0.0025,True
+100000,54.6156,145.5454,0.0001,0.0025,True
+1000000,703.184,1499.9183,0.0001,0.0025,True
